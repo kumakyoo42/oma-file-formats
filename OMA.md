@@ -1,7 +1,7 @@
 # Description of the OMA File Format
 
 *Note: This document is considered final. Updates will only be made to
-clearify unclear statements, to correct mistakes, or to add supported
+clarify unclear statements, to correct mistakes, or to add supported
 compression algorithms. The file format itself will not change unless
 the version byte increases.*
 
@@ -123,7 +123,7 @@ for each element. The sixth entry indicates whether elements with
 multiple keys are stored only once or multiple times.
 
 The bounding box restricts the locations of the elements. Unless no
-bounding box is giveb, all elements of the file must be completely
+bounding box is given, all elements of the file must be completely
 inside of the bounding box.
 
 The chunktable position specifies the file position where the
@@ -171,9 +171,9 @@ compression and performance. The Deflate compression algorithm does
 not store any additional data.
 
 In any case, if a compression algorithm is used, the compressed parts
-of this file are always preceeded by an int, which specifies the
-length of the compressed part, so that programms may extract the
-compressed parts completely from the file and decompress them at once.
+of this file are always preceded by an int, which specifies the length
+of the compressed part, so that programs may extract the compressed
+parts completely from the file and decompress them at once.
 
 *Note: There are plans to add support for the Zstandard compression
 algorithm in the near future. Its name will be 'ZSTD'. Further
@@ -400,7 +400,7 @@ here.
       smallint position
 
 Each member entry consists of the id of the collection this element
-belongs to, the role it playes and the position, which can be used to
+belongs to, the role it plays and the position, which can be used to
 sort the elements of a collection.
 
     <meta> ::=
@@ -424,7 +424,7 @@ and uid and username of the user who did the most recent change.
 
 As an example the file [example.oma](/example.oma) is used. It is a
 converted version of the artifical OSM file
-[example.osm](/example.osm). ID and timestamp where preserved from the
+[example.osm](/example.osm). ID and timestamp were preserved from the
 meta data and the type file [example.type](/example.type) was used.
 
 You might compare this and the following descriptions with
@@ -606,7 +606,7 @@ The second element:
     +002b  02 0e                    longitude: 7.8688278 (0x04b0ae08 + 0x020e)
     +002d  fb ba                    latitude: 47.9998736 (0x1c9c3756 + 0xfbba - 0x10000)
     +002f  04                       four tags
-    +0030  0a 6c 65 61 66 5f 63 79  key: 'leave_cycle'
+    +0030  0a 6c 65 61 66 5f 63 79  key: 'leaf_cycle'
            63 6c 65
     +003b  09 65 76 65 72 67 72 65  value: 'evergreen'
            65 6e
@@ -698,7 +698,7 @@ Uncompressed:
 
 ### Block 1
 
-    0219  00 00 00 63              position of the slice table (0x268)
+    0219  00 00 00 63              position of the slice table (0x27c)
 
     027c  01                       one entry
     027d  00 00 00 04              start of slice 1 at 0x0004
